@@ -1,6 +1,6 @@
 """Explain Your Job to Grandma in One Line — deterministic entry.
 
-Writes one sentence (25 words, 143 characters) to /output/entry.txt,
+Writes one sentence (25 words, 142 characters) to /output/entry.txt,
 honouring MAKEFUN_OUTPUT_DIR when the harness sets it. The line names a
 modern job, stages one counted scene (12 strangers, 47 minutes, one
 button), and closes on a grandma-world door handle — no meta comment.
